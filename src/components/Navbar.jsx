@@ -81,29 +81,31 @@ const Navbar = () => {
       <List>
         {menuItems.map((item) => (
           <ListItem key={item.id} disablePadding>
-            <ListItemButton
-              onClick={() => {
-                scrollToSection(item.id);
-                setMobileOpen(false);
-              }}
-              sx={{
-                py: 2,
-                justifyContent: "center",
-                textAlign: "center",
-                "&:hover": {
-                  bgcolor: "rgba(255,77,45,0.1)",
-                  color: "#ff4d2d",
-                },
-              }}
-            >
-              <ListItemText
-                primary={item.name}
-                primaryTypographyProps={{
-                  textAlign: "center",
-                  fontSize: "1.1rem",
-                }}
-              />
-            </ListItemButton>
+           <ListItemButton
+  onClick={() => {
+    scrollToSection(item.id);
+    setMobileOpen(false);
+  }}
+  sx={{
+    py: 1.8,
+    px: 3,
+    justifyContent: "flex-start",
+    textAlign: "left",
+    "&:hover": {
+      bgcolor: "rgba(255,77,45,0.1)",
+      color: "#ff4d2d",
+    },
+  }}
+>
+  <ListItemText
+    primary={item.name}
+    primaryTypographyProps={{
+      textAlign: "left",
+      fontSize: "1rem",
+      fontWeight: 500,
+    }}
+  />
+</ListItemButton>
           </ListItem>
         ))}
       </List>
@@ -237,9 +239,9 @@ const Navbar = () => {
               borderBottomLeftRadius: "20px",
               borderBottomRightRadius: "20px",
               mt: "85px", // below navbar
-              width: "95%",
+              width: "100%",
               mx: "auto",
-              left: "50%",
+              // left: "80%",
               transform: "translateX(-50%)",
               overflow: "hidden",
             },

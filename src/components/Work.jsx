@@ -17,257 +17,293 @@ import swachh from "../assets/Swachh.png";
 import accounting from "../assets/Accounting.png";
 import internship from "../assets/Internship.png";
 
-// const projects = [
-//   {
-//     title: "Food Ordering App",
-//     image: foodImg,
-//     category: "Full Stack",
-//     description:
-//       "Full-stack food ordering platform with authentication, cart management, order tracking, and payment integration.",
-//   },
-//   {
-//     title: "Swachh Polymers",
-//     image: swachh,
-//     category: "Business Website",
-//     description:
-//       "Modern responsive company website showcasing products, services, and business information.",
-//   },
-//   {
-//     title: "Accounting System",
-//     image: accounting,
-//     category: "Full Stack",
-//     description:
-//       "Inventory and accounting management system with analytics, reporting, and role-based access.",
-//   },
-//   {
-//     title: "Prashikhan",
-//     image: internship,
-//     category: "Web App Design",
-//     description:
-//       "Internship portal connecting students and companies with application and management features.",
-//   },
-// ];
-
 const projects = [
- {
-  title: "Food Ordering App",
-  image: foodImg,
-  category: "Full Stack",
-
-  description:
-    "A modern food ordering platform that enables customers to explore menus, place orders, make secure online payments, and track their orders seamlessly.",
-
-  tagline:
-    "Delivering a seamless digital dining experience with real-time ordering and management.",
-
-  overview:
-    "Developed a full-stack food ordering application designed to streamline restaurant operations and enhance customer experience. The platform provides an intuitive interface for browsing food categories, managing carts, placing orders, and tracking order status, while administrators can efficiently manage products, customers, and orders through a dedicated dashboard.",
-
-  problem:
-    "Many local restaurants rely on manual order management, resulting in inefficient workflows, delayed order processing, and limited visibility into customer activities.",
-
-  solution:
-    "Built a centralized web application with role-based access, secure authentication, real-time order management, and integrated online payments to automate restaurant operations and improve customer engagement.",
-
-  features: [
-    "Secure JWT Authentication",
-    "Role-Based User & Admin Access",
-    "Dynamic Menu & Category Management",
-    "Shopping Cart Functionality",
-    "Real-Time Order Tracking",
-    "Razorpay Payment Integration",
-    "Customer & Order Management Dashboard",
-    "Responsive Mobile-Friendly Design"
-  ],
-
-  impact: [
-    "Automated restaurant order management",
-    "Improved customer ordering experience",
-    "Reduced manual operational workload",
-    "Enhanced order tracking and transparency"
-  ],
-
-  technologies: [
-    "React.js",
-    "Redux Toolkit",
-    "Material UI",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "JWT",
-    "Razorpay"
-  ],
-
-  duration: "3 Months",
-
-  role: "Full Stack Developer",
-
-  github: "https://github.com/yugas1105",
-  liveLink: "https://food-app-demo.com",
-},
   {
-  title: "Swachh Polymers",
-  image: swachh,
-  category: "Business Website",
+    title: "Food Ordering App",
+    image: foodImg,
+    category: "Full Stack",
 
-  description:
-    "A professional corporate website designed to showcase products, services, and company information while strengthening the brand's digital presence.",
+    description:
+      "A modern food ordering platform that enables customers to explore menus, place orders, make secure online payments, and track their orders seamlessly.",
 
-  tagline:
-    "Empowering industrial growth through a modern and impactful digital experience.",
+    tagline:
+      "Delivering a seamless digital dining experience with real-time ordering and management.",
 
-  overview:
-    "Developed a responsive business website for Swachh Polymers to establish a strong online presence and effectively present the company's products, services, and industry expertise. The website focuses on clean design, intuitive navigation, and seamless user experience across all devices.",
+    overview:
+      "Developed a full-stack food ordering application designed to streamline restaurant operations and enhance customer experience. The platform provides an intuitive interface for browsing food categories, managing carts, placing orders, and tracking order status, while administrators can efficiently manage products, customers, and orders through a dedicated dashboard.",
 
-  problem:
-    "The company lacked a modern digital platform to showcase its product portfolio, communicate its services, and generate business inquiries from potential customers.",
+    problem:
+      "Many local restaurants rely on manual order management, resulting in inefficient workflows, delayed order processing, and limited visibility into customer activities.",
 
-  solution:
-    "Built a responsive and visually appealing corporate website that highlights the company's offerings, improves accessibility to business information, and provides a streamlined way for customers to connect with the organization.",
+    solution:
+      "Built a centralized web application with role-based access, secure authentication, real-time order management, and integrated online payments to automate restaurant operations and improve customer engagement.",
 
-  features: [
-    "Responsive Mobile-First Design",
-    "Product & Service Showcase",
-    "Company Profile & About Section",
-    "Contact & Inquiry Forms",
-    "SEO-Friendly Structure",
-    "Fast Loading Performance",
-    "Modern UI/UX Design",
-    "Cross-Browser Compatibility"
-  ],
+    features: [
+      "Secure JWT Authentication",
+      "Role-Based User & Admin Access",
+      "Dynamic Menu & Category Management",
+      "Shopping Cart Functionality",
+      "Real-Time Order Tracking",
+      "Razorpay Payment Integration",
+      "Customer & Order Management Dashboard",
+      "Responsive Mobile-Friendly Design",
+    ],
 
-  impact: [
-    "Enhanced online brand visibility",
-    "Improved customer engagement",
-    "Simplified product discovery",
-    "Increased business inquiry opportunities"
-  ],
+    impact: [
+      "Automated restaurant order management",
+      "Improved customer ordering experience",
+      "Reduced manual operational workload",
+      "Enhanced order tracking and transparency",
+    ],
 
-  technologies: [
-    "React.js",
-    "Material UI",
-    "JavaScript",
-    "HTML5",
-    "CSS3",
-    "Responsive Design"
-  ],
+    technologies: [
+      "React.js",
+      "Redux Toolkit",
+      "Material UI",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "Razorpay",
+    ],
 
-  duration: "1 Month",
+    duration: "3 Months",
 
-  role: "Frontend Developer",
+    role: "Full Stack Developer",
 
-  github: "https://github.com/yugas1105",
-  liveLink: "https://swachhpolymers.com/",
-},
- {
-  title: "Accounting System",
-  image: accounting,
-  category: "Full Stack",
+    // github: "https://github.com/yugas1105",
+    // liveLink: "https://food-app-demo.com",
 
-  description:
-    "A comprehensive accounting and inventory management system designed to streamline financial operations, stock management, and business reporting through a centralized digital platform.",
+    liveLinks: [
+      {
+        label: "Customer Panel",
+        url: "https://food-kart-murex.vercel.app/",
+      },
+      {
+        label: "Admin Panel",
+        url: "https://food-kart-admin.vercel.app/",
+      },
+      // {
+      //   label: "Backend API",
+      //   url: "https://food-server-42on.onrender.com/",
+      // },
+    ],
 
-  tagline:
-    "Simplifying business finance, inventory tracking, and decision-making through automation.",
+    githubLinks: [
+      // Replace these with your actual repository URLs.
+      // Remove any entry that you do not have yet.
+      {
+        label: "Customer Source",
+        url: "https://github.com/yugas1105/food-customer",
+      },
+      {
+        label: "Admin Source",
+        url: "https://github.com/yugas1105/food-admin",
+      },
+      {
+        label: "Backend Source",
+        url: "https://github.com/yugas1105/food-server",
+      },
+    ],
+  },
+  {
+    title: "Swachh Polymers",
+    image: swachh,
+    category: "Business Website",
 
-  overview:
-    "Developed a full-stack accounting and inventory management solution that enables businesses to manage products, stock levels, sales, purchases, customers, vendors, and financial records from a single dashboard. The system provides real-time insights through analytics and reports, helping organizations make informed business decisions.",
+    description:
+      "A professional corporate website designed to showcase products, services, and company information while strengthening the brand's digital presence.",
 
-  problem:
-    "Small and medium-sized businesses often rely on spreadsheets and manual processes to manage inventory and financial records, leading to errors, inefficiencies, and limited visibility into business performance.",
+    tagline:
+      "Empowering industrial growth through a modern and impactful digital experience.",
 
-  solution:
-    "Built a centralized platform that automates inventory tracking, transaction management, financial reporting, and business analytics while providing secure role-based access for different users.",
+    overview:
+      "Developed a responsive business website for Swachh Polymers to establish a strong online presence and effectively present the company's products, services, and industry expertise. The website focuses on clean design, intuitive navigation, and seamless user experience across all devices.",
 
-  features: [
-    "Inventory & Stock Management",
-    "Sales & Purchase Tracking",
-    "Customer & Vendor Management",
-    "Role-Based Authentication",
-    "Financial Reports & Analytics",
-    "Dashboard with Business Insights",
-    "Transaction History Management",
-    "Responsive Admin Interface"
-  ],
+    problem:
+      "The company lacked a modern digital platform to showcase its product portfolio, communicate its services, and generate business inquiries from potential customers.",
 
-  impact: [
-    "Reduced manual accounting efforts",
-    "Improved inventory visibility and control",
-    "Enabled data-driven business decisions",
-    "Centralized financial and operational records"
-  ],
+    solution:
+      "Built a responsive and visually appealing corporate website that highlights the company's offerings, improves accessibility to business information, and provides a streamlined way for customers to connect with the organization.",
 
-  technologies: [
-    "React.js",
-    "Material UI",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "JWT Authentication",
-    "Chart.js"
-  ],
+    features: [
+      "Responsive Mobile-First Design",
+      "Product & Service Showcase",
+      "Company Profile & About Section",
+      "Contact & Inquiry Forms",
+      "SEO-Friendly Structure",
+      "Fast Loading Performance",
+      "Modern UI/UX Design",
+      "Cross-Browser Compatibility",
+    ],
 
-  duration: "4 Months",
+    impact: [
+      "Enhanced online brand visibility",
+      "Improved customer engagement",
+      "Simplified product discovery",
+      "Increased business inquiry opportunities",
+    ],
 
-  role: "Full Stack Developer",
+    technologies: [
+      "React.js",
+      "Material UI",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Responsive Design",
+    ],
 
-  github: "https://github.com/yugas1105",
-  liveLink: "https://accounting-demo.com",
-},
- {
-  title: "Prashikhan",
-  image: internship,
-  category: "Web Application",
+    duration: "1 Month",
 
-  description:
-    "A comprehensive internship and training management platform that connects students, colleges, and organizations while simplifying the internship application and tracking process.",
+    role: "Frontend Developer",
 
-  tagline:
-    "Bridging the gap between students and career opportunities through a unified digital platform.",
+    liveLinks: [
+      {
+        label: "Live Website",
+        url: "https://swachhpolymers.com/",
+      },
+    ],
 
-  overview:
-    "Developed a full-stack internship management system that enables students to discover opportunities, apply for internships, track application status, and manage their profiles. The platform also provides organizations with tools to post internships, review applications, and manage candidates efficiently.",
+    githubLinks: [
+      {
+        label: "GitHub",
+        url: "https://github.com/yugas1105",
+      },
+    ],
+  },
+  {
+    title: "Accounting System",
+    image: accounting,
+    category: "Full Stack",
 
-  problem:
-    "Students often struggle to find relevant internship opportunities, while organizations face challenges in managing applications through scattered communication channels and manual processes.",
+    description:
+      "A comprehensive accounting and inventory management system designed to streamline financial operations, stock management, and business reporting through a centralized digital platform.",
 
-  solution:
-    "Built a centralized platform that streamlines internship discovery, application management, candidate tracking, and communication between students and recruiters, improving the overall recruitment workflow.",
+    tagline:
+      "Simplifying business finance, inventory tracking, and decision-making through automation.",
 
-  features: [
-    "Student Registration & Profile Management",
-    "Internship Listings & Search",
-    "Online Application Submission",
-    "Application Status Tracking",
-    "Company Dashboard",
-    "Internship Posting & Management",
-    "Candidate Review System",
-    "Responsive User Interface"
-  ],
+    overview:
+      "Developed a full-stack accounting and inventory management solution that enables businesses to manage products, stock levels, sales, purchases, customers, vendors, and financial records from a single dashboard. The system provides real-time insights through analytics and reports, helping organizations make informed business decisions.",
 
-  impact: [
-    "Simplified internship application process",
-    "Improved accessibility to career opportunities",
-    "Reduced manual recruitment efforts",
-    "Enhanced collaboration between students and organizations"
-  ],
+    problem:
+      "Small and medium-sized businesses often rely on spreadsheets and manual processes to manage inventory and financial records, leading to errors, inefficiencies, and limited visibility into business performance.",
 
-  technologies: [
-    "React.js",
-    "Material UI",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "JWT Authentication"
-  ],
+    solution:
+      "Built a centralized platform that automates inventory tracking, transaction management, financial reporting, and business analytics while providing secure role-based access for different users.",
 
-  duration: "2 Months",
+    features: [
+      "Inventory & Stock Management",
+      "Sales & Purchase Tracking",
+      "Customer & Vendor Management",
+      "Role-Based Authentication",
+      "Financial Reports & Analytics",
+      "Dashboard with Business Insights",
+      "Transaction History Management",
+      "Responsive Admin Interface",
+    ],
 
-  role: "Full Stack Developer",
+    impact: [
+      "Reduced manual accounting efforts",
+      "Improved inventory visibility and control",
+      "Enabled data-driven business decisions",
+      "Centralized financial and operational records",
+    ],
 
-  github: "https://github.com/yugas1105",
-  liveLink: "https://prashikhan-demo.com",
-},
+    technologies: [
+      "React.js",
+      "Material UI",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT Authentication",
+      "Chart.js",
+    ],
+
+    duration: "4 Months",
+
+    role: "Full Stack Developer",
+
+     liveLinks: [
+  {
+    label: "Live Demo",
+    url: "https://accounting-demo.com",
+  },
+],
+
+githubLinks: [
+  {
+    label: "GitHub",
+    url: "https://github.com/yugas1105",
+  },
+],
+
+  },
+  {
+    title: "Prashikhan",
+    image: internship,
+    category: "Web Application",
+
+    description:
+      "A comprehensive internship and training management platform that connects students, colleges, and organizations while simplifying the internship application and tracking process.",
+
+    tagline:
+      "Bridging the gap between students and career opportunities through a unified digital platform.",
+
+    overview:
+      "Developed a full-stack internship management system that enables students to discover opportunities, apply for internships, track application status, and manage their profiles. The platform also provides organizations with tools to post internships, review applications, and manage candidates efficiently.",
+
+    problem:
+      "Students often struggle to find relevant internship opportunities, while organizations face challenges in managing applications through scattered communication channels and manual processes.",
+
+    solution:
+      "Built a centralized platform that streamlines internship discovery, application management, candidate tracking, and communication between students and recruiters, improving the overall recruitment workflow.",
+
+    features: [
+      "Student Registration & Profile Management",
+      "Internship Listings & Search",
+      "Online Application Submission",
+      "Application Status Tracking",
+      "Company Dashboard",
+      "Internship Posting & Management",
+      "Candidate Review System",
+      "Responsive User Interface",
+    ],
+
+    impact: [
+      "Simplified internship application process",
+      "Improved accessibility to career opportunities",
+      "Reduced manual recruitment efforts",
+      "Enhanced collaboration between students and organizations",
+    ],
+
+    technologies: [
+      "React.js",
+      "Material UI",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT Authentication",
+    ],
+
+    duration: "2 Months",
+
+    role: "Full Stack Developer",
+
+   
+liveLinks: [
+  {
+    label: "Live Demo",
+    url: "https://prashikhan-demo.com",
+  },
+],
+
+githubLinks: [
+  {
+    label: "GitHub",
+    url: "https://github.com/yugas1105",
+  },
+],
+  },
 ];
 
 const cardStyle = {
@@ -363,6 +399,7 @@ const Work = () => {
             <Card sx={cardStyle}>
               {/* Image */}
               <Box
+                onClick={() => setSelectedProject(project)}
                 sx={{
                   position: "relative",
                   height: {
@@ -476,21 +513,25 @@ const Work = () => {
       <Dialog
         open={Boolean(selectedProject)}
         onClose={() => setSelectedProject(null)}
-        maxWidth="md"
+        maxWidth={false}
         fullWidth
         BackdropProps={{
           sx: {
-            backdropFilter: "blur(12px)",
-            backgroundColor: "rgba(0,0,0,0.7)",
+            backdropFilter: "blur(10px)",
+            backgroundColor: "rgba(0,0,0,0.72)",
           },
         }}
         PaperProps={{
           sx: {
             bgcolor: "#111114",
             color: "#fff",
-            borderRadius: "20px",
-            border: "1px solid rgba(255,255,255,0.08)",
+            width: "min(900px, 94vw)",
+            maxWidth: "900px",
+            height: { xs: "auto", md: "min(650px, 88vh)" },
+            maxHeight: "88vh",
             overflow: "hidden",
+            borderRadius: "18px",
+            border: "1px solid rgba(255,255,255,0.08)",
           },
         }}
       >
@@ -499,38 +540,44 @@ const Work = () => {
             {/* Header */}
             <Box
               sx={{
-                p: 3,
+                px: { xs: 2, md: 3 },
+                py: 2,
+                pr: 7,
                 borderBottom: "1px solid rgba(255,255,255,0.08)",
                 position: "relative",
+                flexShrink: 0,
               }}
             >
               <IconButton
                 onClick={() => setSelectedProject(null)}
+                size="small"
                 sx={{
                   position: "absolute",
-                  top: 16,
-                  right: 16,
-                  color: "#fff",
+                  top: 14,
+                  right: 14,
+                  color: "#aaa",
                 }}
               >
-                <CloseIcon />
+                <CloseIcon fontSize="small" />
               </IconButton>
 
               <Chip
                 label={selectedProject.category}
                 size="small"
                 sx={{
-                  bgcolor: "#ff4d2d20",
-                  color: "#ff4d2d",
-                  mb: 2,
+                  bgcolor: "rgba(255,77,45,0.12)",
+                  color: "#ff6b50",
+                  fontSize: "0.7rem",
+                  height: 23,
+                  mb: 1,
                 }}
               />
 
               <Typography
-                variant="h4"
-                fontWeight={700}
                 sx={{
-                  mb: 1,
+                  fontSize: { xs: "1.2rem", md: "1.55rem" },
+                  fontWeight: 700,
+                  mb: 0.5,
                 }}
               >
                 {selectedProject.title}
@@ -538,211 +585,226 @@ const Work = () => {
 
               <Typography
                 sx={{
-                  color: "#9ca3af",
-                  lineHeight: 1.8,
+                  color: "#a1a1aa",
+                  fontSize: "0.82rem",
+                  lineHeight: 1.6,
+                  display: "-webkit-box",
+                  WebkitLineClamp: 2,
+                  WebkitBoxOrient: "vertical",
+                  overflow: "hidden",
                 }}
               >
                 {selectedProject.description}
               </Typography>
             </Box>
 
-            <DialogContent sx={{ p: 4 }}>
-              {/* Overview */}
-              <Typography
-                variant="h6"
-                sx={{
-                  mb: 1,
-                  color: "#fff",
-                  fontWeight: 600,
-                }}
-              >
-                Project Overview
-              </Typography>
-
-              <Typography
-                sx={{
-                  color: "#b0b0b0",
-                  lineHeight: 1.9,
-                  mb: 4,
-                }}
-              >
-                {selectedProject.overview}
-              </Typography>
-
-              {/* Problem */}
-              <Typography
-                variant="h6"
-                sx={{
-                  mb: 1,
-                  color: "#fff",
-                  fontWeight: 600,
-                }}
-              >
-                Problem
-              </Typography>
-
-              <Typography
-                sx={{
-                  color: "#b0b0b0",
-                  lineHeight: 1.9,
-                  mb: 4,
-                }}
-              >
-                {selectedProject.problem}
-              </Typography>
-
-              {/* Solution */}
-              <Typography
-                variant="h6"
-                sx={{
-                  mb: 1,
-                  color: "#fff",
-                  fontWeight: 600,
-                }}
-              >
-                Solution
-              </Typography>
-
-              <Typography
-                sx={{
-                  color: "#b0b0b0",
-                  lineHeight: 1.9,
-                  mb: 4,
-                }}
-              >
-                {selectedProject.solution}
-              </Typography>
-
+            {/* Main Content */}
+            <DialogContent
+              sx={{
+                p: { xs: 2, md: 3 },
+                overflow: { xs: "auto", md: "hidden" },
+                display: "flex",
+                flexDirection: "column",
+                gap: 2,
+                flex: 1,
+                minHeight: 0,
+                scrollbarWidth: "thin",
+              }}
+            >
               {/* Features */}
-              <Typography
-                variant="h6"
-                sx={{
-                  mb: 2,
-                  color: "#fff",
-                  fontWeight: 600,
-                }}
-              >
-                Key Features
-              </Typography>
+              <Box>
+                <Typography
+                  sx={{
+                    fontSize: "0.9rem",
+                    fontWeight: 600,
+                    mb: 1.2,
+                  }}
+                >
+                  Key Features
+                </Typography>
 
-              <Box sx={{ mb: 4 }}>
-                {selectedProject.features?.map((feature) => (
-                  <Typography
-                    key={feature}
-                    sx={{
-                      color: "#b0b0b0",
-                      mb: 1,
-                    }}
-                  >
-                    ✓ {feature}
-                  </Typography>
-                ))}
+                <Box
+                  sx={{
+                    display: "grid",
+                    gridTemplateColumns: {
+                      xs: "1fr",
+                      sm: "repeat(2, minmax(0, 1fr))",
+                    },
+                    gap: 1,
+                  }}
+                >
+                  {selectedProject.features?.slice(0, 4).map((feature) => (
+                    <Box
+                      key={feature}
+                      sx={{
+                        display: "flex",
+                        alignItems: "flex-start",
+                        gap: 1,
+                        p: 1.1,
+                        bgcolor: "#19191e",
+                        borderRadius: "8px",
+                        border: "1px solid rgba(255,255,255,0.05)",
+                        minWidth: 0,
+                      }}
+                    >
+                      <Typography
+                        sx={{
+                          color: "#ff6045",
+                          fontSize: "0.8rem",
+                          fontWeight: 700,
+                        }}
+                      >
+                        ✓
+                      </Typography>
+
+                      <Typography
+                        sx={{
+                          fontSize: "0.78rem",
+                          lineHeight: 1.5,
+                          color: "#d4d4d8",
+                        }}
+                      >
+                        {feature}
+                      </Typography>
+                    </Box>
+                  ))}
+                </Box>
               </Box>
 
-              {/* Tech Stack */}
-              <Typography
-                variant="h6"
-                sx={{
-                  mb: 2,
-                  color: "#fff",
-                  fontWeight: 600,
-                }}
-              >
-                Technologies Used
-              </Typography>
+              {/* Technologies */}
+              <Box>
+                <Typography
+                  sx={{
+                    fontSize: "0.9rem",
+                    fontWeight: 600,
+                    mb: 1,
+                  }}
+                >
+                  Technologies
+                </Typography>
 
-              <Box
-                sx={{
-                  display: "flex",
-                  flexWrap: "wrap",
-                  gap: 1,
-                  mb: 4,
-                }}
-              >
-                {selectedProject.technologies.map((tech) => (
-                  <Chip
-                    key={tech}
-                    label={tech}
-                    sx={{
-                      bgcolor: "#1d1d21",
-                      color: "#fff",
-                    }}
-                  />
-                ))}
+                <Box sx={{ display: "flex", flexWrap: "wrap", gap: 0.7 }}>
+                  {selectedProject.technologies?.map((tech) => (
+                    <Chip
+                      key={tech}
+                      label={tech}
+                      size="small"
+                      sx={{
+                        bgcolor: "#222228",
+                        color: "#d4d4d8",
+                        height: 25,
+                        fontSize: "0.7rem",
+                        borderRadius: "6px",
+                      }}
+                    />
+                  ))}
+                </Box>
               </Box>
 
-              {/* Stats */}
+              {/* Role and Duration */}
               <Box
                 sx={{
                   display: "flex",
                   gap: 4,
-                  flexWrap: "wrap",
-                  p: 2,
-                  borderRadius: "12px",
-                  bgcolor: "#1a1a1f",
-                  mb: 4,
+                  p: 1.5,
+                  bgcolor: "#19191e",
+                  borderRadius: "9px",
                 }}
               >
                 <Box>
                   <Typography
-                    sx={{
-                      color: "#ff4d2d",
-                      fontSize: "0.85rem",
-                    }}
+                    sx={{ color: "#ff6b50", fontSize: "0.68rem", mb: 0.4 }}
                   >
-                    Role
+                    ROLE
                   </Typography>
-                  <Typography>{selectedProject.role}</Typography>
+                  <Typography sx={{ fontSize: "0.8rem" }}>
+                    {selectedProject.role || "Developer"}
+                  </Typography>
                 </Box>
 
-                <Box>
-                  <Typography
-                    sx={{
-                      color: "#ff4d2d",
-                      fontSize: "0.85rem",
-                    }}
-                  >
-                    Duration
-                  </Typography>
-                  <Typography>{selectedProject.duration}</Typography>
-                </Box>
+                {selectedProject.duration && (
+                  <Box>
+                    <Typography
+                      sx={{ color: "#ff6b50", fontSize: "0.68rem", mb: 0.4 }}
+                    >
+                      DURATION
+                    </Typography>
+                    <Typography sx={{ fontSize: "0.8rem" }}>
+                      {selectedProject.duration}
+                    </Typography>
+                  </Box>
+                )}
               </Box>
 
-              {/* Buttons */}
-              <Box
-                sx={{
-                  display: "flex",
-                  gap: 2,
-                  flexWrap: "wrap",
-                }}
-              >
-                <Button
-                  variant="contained"
-                  href={selectedProject.liveLink}
-                  target="_blank"
-                  sx={{
-                    bgcolor: "#ff4d2d",
-                    textTransform: "none",
-                    px: 3,
-                  }}
-                >
-                  Live Demo
-                </Button>
+             
+{/* Dynamic Project Links */}
+<Box
+  sx={{
+    display: "flex",
+    flexWrap: "wrap",
+    gap: 1,
+    mt: "auto",
+    pt: 1,
+  }}
+>
+  {/* Live Links */}
+  {selectedProject.liveLinks
+    ?.filter((link) => link.url)
+    .map((link, index) => (
+      <Button
+        key={`live-${index}`}
+        variant="contained"
+        href={link.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        sx={{
+          bgcolor: "#ff4d2d",
+          color: "#fff",
+          fontSize: "0.76rem",
+          textTransform: "none",
+          borderRadius: "8px",
+          px: 1.8,
+          py: 0.7,
+          boxShadow: "none",
+          "&:hover": {
+            bgcolor: "#e63e20",
+            boxShadow: "none",
+          },
+        }}
+      >
+        {link.label}
+      </Button>
+    ))}
 
-                <Button
-                  variant="outlined"
-                  href={selectedProject.github}
-                  target="_blank"
-                  sx={{
-                    color: "#fff",
-                    borderColor: "#555",
-                    textTransform: "none",
-                    px: 3,
-                  }}
-                >
-                  GitHub
-                </Button>
-              </Box>
+  {/* GitHub Links */}
+  {selectedProject.githubLinks
+    ?.filter((link) => link.url)
+    .map((link, index) => (
+      <Button
+        key={`github-${index}`}
+        variant="outlined"
+        href={link.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        sx={{
+          color: "#e4e4e7",
+          borderColor: "#404047",
+          fontSize: "0.76rem",
+          textTransform: "none",
+          borderRadius: "8px",
+          px: 1.8,
+          py: 0.7,
+          "&:hover": {
+            borderColor: "#ff4d2d",
+            bgcolor: "rgba(255,77,45,0.06)",
+          },
+        }}
+      >
+        {link.label}
+      </Button>
+    ))}
+</Box>
+
             </DialogContent>
           </>
         )}
