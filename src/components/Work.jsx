@@ -81,7 +81,7 @@ const projects = [
       },
       {
         label: "Admin Panel",
-        url: "https://food-kart-admin.vercel.app/",
+        url: "https://food-kart-murex.vercel.app/admin",
       },
       // {
       //   label: "Backend API",
@@ -233,7 +233,7 @@ const projects = [
 githubLinks: [
   {
     label: "GitHub",
-    url: "https://github.com/yugas1105",
+    url: " https://github.com/yugas1105/smart-accounting-system",
   },
 ],
 
@@ -300,7 +300,7 @@ liveLinks: [
 githubLinks: [
   {
     label: "GitHub",
-    url: "https://github.com/yugas1105",
+    url: "https://github.com/yugas1105/internship_project",
   },
 ],
   },

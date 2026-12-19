@@ -449,7 +449,7 @@ const Home = () => {
 
           <Button
             variant="outlined"
-            onClick={() => window.open("/resume.pdf", "_blank")}
+            onClick={() => window.open("/Swati_Sonawane_Resume_FullStack.pdf", "_blank")}
             sx={{
               textTransform: "none",
               borderRadius: "12px",

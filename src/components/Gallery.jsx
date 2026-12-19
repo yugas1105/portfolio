@@ -4,7 +4,7 @@ import foodkartAdmin from "../assets/foodkart-admin.png";
 import prashikshan from "../assets/prashikshan.png";
 import swachhPolymers from "../assets/swachh-polymers.png";
 import inventoryERP from "../assets/inventory-erp.png";
-import workspace from "../assets/workspace-gallery-professional.webp";
+import workspace from "../assets/workspace.png";
 import NorthEastIcon from "@mui/icons-material/NorthEast";
 
 const images = [
@@ -194,78 +194,68 @@ const Gallery = () => {
         >
           {loopImages.map((item, i) => (
             <Box
-              key={`${item.src}-${i}`}
+              key={`${item.title}-${i}`}
               sx={{
                 width: {
-                  xs: "260px",
-                  sm: "320px",
-                  md: "420px",
+                  xs: "300px",
+                  sm: "400px",
+                  md: "500px",
                 },
                 flexShrink: 0,
-                position: "relative",
                 overflow: "hidden",
-                borderRadius: "16px",
+                borderRadius: "14px",
+                bgcolor: "#141416",
                 border: "1px solid rgba(255,255,255,0.1)",
-                transition: "border-color 0.4s ease",
+                transition: "border-color 0.3s ease",
 
                 "&:hover": {
                   borderColor: "#ff4d2d",
                 },
 
                 "&:hover img": {
-                  transform: "scale(1.05)",
-                },
-
-                "&:hover .gallery-caption": {
-                  opacity: 1,
-                  transform: "translateY(0)",
+                  transform: "scale(1.015)",
                 },
               }}
             >
-              {/* IMAGE */}
+              {/* FULL IMAGE */}
 
               <Box
-                component="img"
-                src={item.src}
-                alt={item.alt}
-                loading="lazy"
                 sx={{
-                  display: "block",
                   width: "100%",
-                  height: {
-                    xs: "210px",
-                    sm: "260px",
-                    md: "340px",
-                  },
-                  objectFit: "cover",
-                  transition: "transform 0.5s ease",
+                  aspectRatio: "1790 / 800",
+                  overflow: "hidden",
+                  bgcolor: "#18181b",
                 }}
-              />
+              >
+                <Box
+                  component="img"
+                  src={item.src}
+                  alt={item.alt}
+                  loading="lazy"
+                  sx={{
+                    display: "block",
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "contain",
+                    transition: "transform 0.4s ease",
+                  }}
+                />
+              </Box>
 
-              {/* DARK OVERLAY & CAPTION */}
+              {/* CAPTION BELOW IMAGE */}
 
               <Box
-                className="gallery-caption"
                 sx={{
-                  position: "absolute",
-                  bottom: 0,
-                  left: 0,
-                  width: "100%",
-                  boxSizing: "border-box",
-                  p: { xs: 2, md: 2.5 },
-                  background:
-                    "linear-gradient(to top, rgba(0,0,0,0.9), transparent)",
-                  opacity: { xs: 1, md: 0 },
-                  transform: {
-                    xs: "translateY(0)",
-                    md: "translateY(10px)",
-                  },
-                  transition: "all 0.35s ease",
+                  px: 2,
+                  py: 1.8,
+                  display: "flex",
+                  flexDirection: "column",
+                  gap: 0.5,
                 }}
               >
                 <Typography
                   sx={{
-                    fontSize: "1.05rem",
+                    fontSize: "0.95rem",
                     fontWeight: 600,
                     color: "#fff",
                   }}
@@ -275,9 +265,8 @@ const Gallery = () => {
 
                 <Typography
                   sx={{
-                    fontSize: "0.8rem",
-                    color: "#c5c5c5",
-                    mt: 0.5,
+                    fontSize: "0.78rem",
+                    color: "#999",
                   }}
                 >
                   {item.subtitle}
