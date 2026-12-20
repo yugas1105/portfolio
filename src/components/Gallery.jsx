@@ -1,7 +1,7 @@
 import { Box, Typography, Button } from "@mui/material";
 import foodkartCustomer from "../assets/foodkart-customer.png";
 import foodkartAdmin from "../assets/foodkart-admin.png";
-import prashikshan from "../assets/prashikshan.png";
+import prashikshan from "../assets/internship-login.png";
 import swachhPolymers from "../assets/swachh-polymers.png";
 import inventoryERP from "../assets/inventory-erp.png";
 import workspace from "../assets/workspace.png";
