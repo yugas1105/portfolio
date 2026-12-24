@@ -239,7 +239,7 @@ githubLinks: [
 
   },
   {
-    title: "Prashikhan",
+    title: "Prashikshan",
     image: internship,
     category: "Web Application",
 

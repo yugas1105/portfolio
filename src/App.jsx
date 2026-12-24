@@ -9,6 +9,8 @@ import "./App.css";
 import CursorDot from "./components/CursorDot";
 import Footer from "./components/Footer";
 import Skills from "./components/Skills";
+import Experience from "./components/Experience";
+import Projects from "./components/Projects";
 
 function App() {
   return (
@@ -24,8 +26,16 @@ function App() {
         <About />
       </div>
 
-      <div id="work">
+      {/* <div id="work">
         <Work />
+      </div> */}
+
+      <div id="experience">
+        <Experience />
+      </div>
+
+      <div id="projects">
+        <Projects />
       </div>
 
       <div id="skills">

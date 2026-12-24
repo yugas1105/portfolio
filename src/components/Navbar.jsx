@@ -65,6 +65,8 @@ const Navbar = () => {
     { name: "Home", id: "home" },
     { name: "About", id: "about" },
     { name: "Work", id: "work" },
+    { name: "Experience", id: "experience" },
+    { name: "Projects", id: "projects" },
     { name: "Skills", id: "skills" },
     { name: "Gallery", id: "gallery" },
   ];
@@ -81,31 +83,31 @@ const Navbar = () => {
       <List>
         {menuItems.map((item) => (
           <ListItem key={item.id} disablePadding>
-           <ListItemButton
-  onClick={() => {
-    scrollToSection(item.id);
-    setMobileOpen(false);
-  }}
-  sx={{
-    py: 1.8,
-    px: 3,
-    justifyContent: "flex-start",
-    textAlign: "left",
-    "&:hover": {
-      bgcolor: "rgba(255,77,45,0.1)",
-      color: "#ff4d2d",
-    },
-  }}
->
-  <ListItemText
-    primary={item.name}
-    primaryTypographyProps={{
-      textAlign: "left",
-      fontSize: "1rem",
-      fontWeight: 500,
-    }}
-  />
-</ListItemButton>
+            <ListItemButton
+              onClick={() => {
+                scrollToSection(item.id);
+                setMobileOpen(false);
+              }}
+              sx={{
+                py: 1.8,
+                px: 3,
+                justifyContent: "flex-start",
+                textAlign: "left",
+                "&:hover": {
+                  bgcolor: "rgba(255,77,45,0.1)",
+                  color: "#ff4d2d",
+                },
+              }}
+            >
+              <ListItemText
+                primary={item.name}
+                primaryTypographyProps={{
+                  textAlign: "left",
+                  fontSize: "1rem",
+                  fontWeight: 500,
+                }}
+              />
+            </ListItemButton>
           </ListItem>
         ))}
       </List>
@@ -189,8 +191,16 @@ const Navbar = () => {
             About
           </Button>
 
-          <Button onClick={() => scrollToSection("work")} sx={navItem}>
+          {/* <Button onClick={() => scrollToSection("work")} sx={navItem}>
             Work
+          </Button> */}
+
+          <Button onClick={() => scrollToSection("experience")} sx={navItem}>
+            Experience
+          </Button>
+
+          <Button onClick={() => scrollToSection("projects")} sx={navItem}>
+            Projects
           </Button>
 
           <Button onClick={() => scrollToSection("skills")} sx={navItem}>
